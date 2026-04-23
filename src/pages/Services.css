@@ -1,0 +1,117 @@
+
+
+.contact-page {
+  font-family: Arial, sans-serif;
+   padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Hero */
+.hero {
+  height:100vh;
+  width: 100%;
+  background: url("/public/img/car10.jpg") center/cover no-repeat;
+  position: relative;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4); /* ปรับความจางตรงนี้ */
+  z-index: 1;
+}
+
+.hero-overlay {
+  
+  background: rgba(0, 0, 0, 0.4);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fff;
+}
+
+.hero-overlay h1 {
+  z-index: 2;
+  margin-top: 50px;
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+.hero-overlay p {
+  font-size: 16px;
+}
+
+/* Form */
+.form-container {
+  z-index: 2;
+  position: absolute;
+  background: #fff;
+  max-width: 700px;
+  margin: -80px auto 50px;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+ 
+  top: 350px;
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+/* options */
+.options {
+  display: flex;
+  gap: 10px;
+}
+
+.options button {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  background: #f8f8f8;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.options button.active {
+  background: #ff4d4d;
+  color: #fff;
+  border: none;
+}
+
+/* button */
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background: #ffc107;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #e0a800;
+}
