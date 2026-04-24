@@ -1,6 +1,13 @@
 import React from 'react'
+import { useNavigate } from 'react-router-dom';
 
 function CarList() {
+   let navigate = useNavigate()
+
+   const nextpage = ()=>{
+    navigate("/menu")
+   }
+
    const cars = [
     { img: "/img/car1.jpg", name: "กระบะสุดจ้าบ" },
     { img: "/img/car2.jpg", name: "ไอ้แดงตัวร้าย" },
@@ -20,7 +27,7 @@ function CarList() {
               <img src={car.img} alt="" />
               <h4>{car.name}</h4>
               <p>รายละเอียด</p>
-              <button className="content-btn" onClick={() => window.location.href = '/menu'}>รายการเพิ่มเติม</button>
+              <button className="content-btn" onClick={nextpage}>รายการเพิ่มเติม</button>
             </div>
           ))}
         </div>
